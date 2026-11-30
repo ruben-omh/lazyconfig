@@ -70,14 +70,14 @@ catalogs:
       specifier: 10.15.0
       version: 10.15.0
     eslint-config-prettier:
-      specifier: 10.1.8
-      version: 10.1.8
+      specifier: 10.1.9
+      version: 10.1.9
     eslint-plugin-jsx-a11y:
       specifier: 6.10.2
       version: 6.10.2
     eslint-plugin-n:
-      specifier: 18.5.0
-      version: 18.5.0
+      specifier: 18.6.0
+      version: 18.6.0
     eslint-plugin-react:
       specifier: 7.37.5
       version: 7.37.5
@@ -160,10 +160,10 @@ importers:
         version: 10.15.0(jiti@2.6.1)
       eslint-config-prettier:
         specifier: 'catalog:'
-        version: 10.1.8(eslint@10.15.0(jiti@2.6.1))
+        version: 10.1.9(eslint@10.15.0(jiti@2.6.1))
       eslint-plugin-n:
         specifier: 'catalog:'
-        version: 18.5.0(eslint@10.15.0(jiti@2.6.1))(typescript@6.0.3)
+        version: 18.6.0(eslint@10.15.0(jiti@2.6.1))(typescript@6.0.3)
       globals:
         specifier: 'catalog:'
         version: 17.14.0
@@ -3152,6 +3152,12 @@ packages:
     peerDependencies:
       eslint: '>=7.0.0'
 
+  eslint-config-prettier@10.1.9:
+    resolution: {integrity: sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==}
+    hasBin: true
+    peerDependencies:
+      eslint: '>=7.0.0'
+
   eslint-plugin-es-x@7.8.0:
     resolution: {integrity: sha512-7Ds8+wAAoV3T+LAKeu39Y5BzXCrGKrcISfgKEqTS4BDN8SFEDQd0S43jiQ8vIa3wUKD07qitZdfzlenSi8/0qQ==}
     engines: {node: ^14.18.0 || >=16.0.0}
@@ -3177,8 +3183,8 @@ packages:
       typescript:
         optional: true
 
-  eslint-plugin-n@18.5.0:
-    resolution: {integrity: sha512-M7uF6MTN/An+AXqvyIbXq7npJIZOkd5eKo8iMMvWrcDVNyZVdA6TF2lw01aKQfCEidRfpnR78GhAjZorlXNHiw==}
+  eslint-plugin-n@18.6.0:
+    resolution: {integrity: sha512-/UcgYfzZhQ6E/b/j4B9gMt6PotgTrF9lT/qMYnPzXYax5UR127J60I1BoF1R1Oa0Kq7LGhY0JUEm93JucJIbWA==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     peerDependencies:
       eslint: '>=8.57.1'
@@ -7890,13 +7896,13 @@ snapshots:
       eslint: 10.8.0(jiti@2.6.1)
       semver: 7.8.5
 
-  eslint-config-prettier@10.1.8(eslint@10.15.0(jiti@2.6.1)):
-    dependencies:
-      eslint: 10.15.0(jiti@2.6.1)
-
   eslint-config-prettier@10.1.8(eslint@10.8.0(jiti@2.6.1)):
     dependencies:
       eslint: 10.8.0(jiti@2.6.1)
+
+  eslint-config-prettier@10.1.9(eslint@10.15.0(jiti@2.6.1)):
+    dependencies:
+      eslint: 10.15.0(jiti@2.6.1)
 
   eslint-plugin-es-x@7.8.0(eslint@10.15.0(jiti@2.6.1)):
     dependencies:
@@ -7945,7 +7951,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  eslint-plugin-n@18.5.0(eslint@10.15.0(jiti@2.6.1))(typescript@6.0.3):
+  eslint-plugin-n@18.6.0(eslint@10.15.0(jiti@2.6.1))(typescript@6.0.3):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.15.0(jiti@2.6.1))
       enhanced-resolve: 5.24.5
