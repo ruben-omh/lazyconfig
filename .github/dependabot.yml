@@ -11,8 +11,6 @@ updates:
       prefix: "chore(deps)"
     labels:
       - dependencies
-    reviewers:
-      - ruben-omh
 
   - package-ecosystem: npm
     directory: /
@@ -25,10 +23,12 @@ updates:
       prefix: "chore(deps)"
     labels:
       - dependencies
-    reviewers:
-      - ruben-omh
     open-pull-requests-limit: 10
     groups:
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
       typescript:
         patterns:
           - "typescript"
