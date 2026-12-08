@@ -42,7 +42,7 @@ const config = {
 		},
 		{
 			// presets has no TS source — its tests are plain .mjs and use JSDoc for types
-			files: ["packages/presets/test/**/*.mjs"],
+			files: ["packages/presets/test/**/*.mjs", "packages/**/__mocks__/**"],
 			rules: {
 				"@typescript-eslint/explicit-function-return-type": "off",
 			},
