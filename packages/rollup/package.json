@@ -1,6 +1,6 @@
 {
 	"name": "@lazyconfig/rollup",
-	"version": "0.1.2",
+	"version": "0.1.3",
 	"description": "Declarative, format-aware Rollup configuration with opt-in pre-configured plugins.",
 	"type": "module",
 	"files": [

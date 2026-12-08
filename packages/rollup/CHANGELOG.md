@@ -1,5 +1,15 @@
 # @lazyconfig/rollup
 
+## 0.1.3
+
+### Patch Changes
+
+- [`fafc747`](https://github.com/ruben-omh/lazyconfig/commit/fafc74794e3b4f9e470c28705c1ced035c551577) Thanks [@ruben-omh](https://github.com/ruben-omh)! - Replace the output-directory normalization regex with linear string
+  scans. The previous pattern used two unbounded quantifiers under a
+  global alternation, which could backtrack polynomially on
+  slash-heavy `outputDir` values (CodeQL `js/polynomial-redos`). Behavior
+  is unchanged.
+
 ## 0.1.2
 
 ### Patch Changes
