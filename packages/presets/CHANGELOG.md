@@ -1,5 +1,14 @@
 # @lazyconfig/presets
 
+## 0.2.1
+
+### Patch Changes
+
+- Updated dependencies [[`fafc747`](https://github.com/ruben-omh/lazyconfig/commit/fafc74794e3b4f9e470c28705c1ced035c551577)]:
+  - @lazyconfig/rollup@0.1.3
+  - @lazyconfig/eslint@0.1.2
+  - @lazyconfig/jest@0.2.1
+
 ## 0.2.0
 
 ### Minor Changes
