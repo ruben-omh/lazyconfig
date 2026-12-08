@@ -37,6 +37,12 @@
 	"publishConfig": {
 		"access": "public"
 	},
+	"funding": [
+		{
+			"type": "github",
+			"url": "https://github.com/sponsors/ruben-omh"
+		}
+	],
 	"homepage": "https://github.com/ruben-omh/lazyconfig/tree/main/packages/prettier#readme",
 	"bugs": {
 		"url": "https://github.com/ruben-omh/lazyconfig/issues"
