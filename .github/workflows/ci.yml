@@ -115,7 +115,7 @@ jobs:
           fail-on-severity: high
           fail-on-scopes: runtime
           deny-licenses: GPL-2.0-only, GPL-3.0-only, GPL-3.0-or-later, AGPL-3.0-only, AGPL-3.0-or-later
-  
+
   # ── Build + Lint + Test (delegated to reusable workflow) ──────────────────
   # Branch protection on main requires this to pass before any PR can land.
   # release.yml relies on that invariant — it does not re-validate before
