@@ -24,9 +24,16 @@ function getOutputFile(
 	outputDir: string,
 	ext?: string,
 ): string {
+	// Strip a leading "./" or leading slashes and any trailing slashes using
+	// linear scans rather than a backtracking regex (CodeQL js/polynomial-redos).
 	// Falls back to "." when stripping consumes the whole value (e.g. "./", "/", "") —
 	// without it the result would start with "/" and point at the filesystem root.
-	const dir = outputDir.trim().replaceAll(/^\.?\/+|\/+$/g, "") || ".";
+	const trimmed = outputDir.trim();
+	let start = trimmed.startsWith("./") ? 2 : 0;
+	while (trimmed[start] === "/") start++;
+	let end = trimmed.length;
+	while (end > start && trimmed[end - 1] === "/") end--;
+	const dir = trimmed.slice(start, end) || ".";
 	const resolvedExt = ext ?? DEFAULT_FORMAT_EXTENSION[format];
 	const base = format === "es" || format === "cjs" ? file : `${file}.${format}`;
 	return `${dir}/${base}.${resolvedExt}`;
