@@ -90,5 +90,5 @@ catalog:
   "rollup": "4.71.0"
   "turbo": "2.11.14"
   "typescript": "6.0.3"
-  "typescript-eslint": "8.75.0"
+  "typescript-eslint": "8.76.0"
   "yargs": "18.2.1"
