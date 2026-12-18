@@ -24,6 +24,18 @@ updates:
     labels:
       - dependencies
     open-pull-requests-limit: 10
+    # TODO: Remove this ignore once typescript-eslint publishes a peer range that
+    # includes TypeScript >= 6.1.0. As of typescript-eslint 8.76.0 (and canary,
+    # Dec 2026) the peer is ">=4.8.4 <6.1.0", so bumping TypeScript past 6.0.x
+    # (e.g. to 7.0.2) breaks the peer dependency and fails install under strict
+    # pnpm. typescript-eslint itself is NOT ignored here, so its updates still
+    # land - that is how we learn when the peer range widens. When lifting: bump
+    # typescript + typescript-eslint + @microsoft/api-extractor together and run
+    # build + lint + test + check:exports. Mirror this across the common-fns,
+    # lazyconfig and timewright monorepos.
+    ignore:
+      - dependency-name: "typescript"
+        versions: [">=6.1.0"]
     groups:
       security:
         applies-to: security-updates
