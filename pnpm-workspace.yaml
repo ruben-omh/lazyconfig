@@ -88,7 +88,7 @@ catalog:
   "rimraf": "6.1.5"
   "prettier": "3.10.3"
   "rollup": "4.71.0"
-  "turbo": "2.11.14"
+  "turbo": "2.11.17"
   "typescript": "6.0.3"
   "typescript-eslint": "8.76.0"
   "yargs": "18.2.1"
