@@ -24,6 +24,11 @@ overrides:
   "brace-expansion@>=2": ">=2.1.7"
   "js-yaml@<4": ">=3.15.2"
   "js-yaml@>=4": ">=4.3.2"
+  # es-toolkit <1.53.1 compiles attacker-controlled options into executable
+  # source in compat `template` (GHSA-rfgr-cjwv-66j6). Pulled in transitively
+  # by @commitlint/cli; the ^1.46.0 range already allows the fix, so this just
+  # pins the floor past the advisory.
+  es-toolkit: ">=1.53.1"
   # parse5 >=7.0.0 <8.1.1 crashes on consecutive low surrogates
   # (GHSA-wp8c-jm64-5g84). The fix is only in the 8.x line. Scope the bump to
   # the affected 7.x/8.0.x range so the unrelated parse5 5/6 instances pulled
