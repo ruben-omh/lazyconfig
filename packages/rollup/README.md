@@ -3,7 +3,7 @@
 [![npm](https://img.shields.io/npm/v/@lazyconfig/rollup?style=flat-square&logo=npm&logoColor=white&color=FFCA28)](https://www.npmjs.com/package/@lazyconfig/rollup)
 [![Downloads](https://img.shields.io/npm/dm/@lazyconfig/rollup?style=flat-square&logo=npm&logoColor=white&label=downloads&color=8957E5)](https://www.npmjs.com/package/@lazyconfig/rollup)
 [![Coverage](https://img.shields.io/codecov/c/github/ruben-omh/lazyconfig?flag=rollup&style=flat-square&logo=codecov&logoColor=white&label=coverage)](https://app.codecov.io/gh/ruben-omh/lazyconfig/flags?flag=rollup)
-[![Rollup](https://img.shields.io/badge/Rollup-4-EC4A3F?style=flat-square&logo=rollup.js&logoColor=white)](https://rollupjs.org/)
+[![Rollup](https://img.shields.io/badge/Rollup-4%20%7C%205-EC4A3F?style=flat-square&logo=rollup.js&logoColor=white)](https://rollupjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License](https://img.shields.io/npm/l/@lazyconfig/rollup?style=flat-square&color=blue)](LICENSE)
 [![Sponsor](https://img.shields.io/github/sponsors/ruben-omh?style=flat-square&logo=githubsponsors&logoColor=white&color=EA4AAA&label=Sponsor)](https://github.com/sponsors/ruben-omh)
