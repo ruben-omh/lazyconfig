@@ -1,6 +1,6 @@
 {
 	"name": "@lazyconfig/presets",
-	"version": "0.2.1",
+	"version": "1.0.0",
 	"description": "Meta-package that bundles all lazyconfig presets for a single-install setup.",
 	"type": "module",
 	"files": [
