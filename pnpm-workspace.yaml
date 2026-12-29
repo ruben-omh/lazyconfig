@@ -24,6 +24,14 @@ overrides:
   "brace-expansion@>=2": ">=2.1.7"
   "js-yaml@<4": ">=3.15.2"
   "js-yaml@>=4": ">=4.3.2"
+  # parse5 >=7.0.0 <8.1.1 crashes on consecutive low surrogates
+  # (GHSA-wp8c-jm64-5g84). The fix is only in the 8.x line. Scope the bump to
+  # the affected 7.x/8.0.x range so the unrelated parse5 5/6 instances pulled
+  # by the eslint toolchain are untouched. jsdom consumes parse5 8 only from
+  # v28 on, so force jsdom onto the parse5-8 line too (capped below 30 to keep
+  # the current Node floor; jsdom 30+ requires Node >=22.22.2).
+  "parse5@>=7.0.0": ">=8.1.1"
+  jsdom: ">=28.0.0 <30.0.0"
 
 allowedDeprecatedVersions:
   glob: "*"
